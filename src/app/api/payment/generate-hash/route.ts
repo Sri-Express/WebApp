@@ -11,7 +11,7 @@ export async function POST(request: NextRequest) {
     // Get merchant credentials
     const merchantId = process.env.NEXT_PUBLIC_PAYHERE_MERCHANT_ID || '1231971';
     // This is server-side, so we can access the non-public env var
-    const merchantSecret = process.env.PAYHERE_MERCHANT_SECRET || 'MjYwMDUxOTgzMDMwNzYwNjk5OTgzNjAyMDY2OTk1NDIzMjYyNjAwNg==';
+    const merchantSecret = process.env.PAYHERE_MERCHANT_SECRET;
 
     console.log('Using merchant ID:', merchantId);
     console.log('Merchant secret available:', !!merchantSecret);
